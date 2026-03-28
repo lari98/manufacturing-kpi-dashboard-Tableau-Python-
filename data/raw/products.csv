@@ -1,0 +1,7 @@
+id,name,target_cycle_sec,complexity
+P001,Kurbelwelle (Crankshaft),42,high
+P002,Nockenwelle (Camshaft),38,high
+P003,Bremsscheibe (Brake Disc),25,medium
+P004,Getriebegehäuse (Gearbox Housing),55,high
+P005,Radnabe (Wheel Hub),30,medium
+P006,Pleuelstange (Connecting Rod),20,low

@@ -1,0 +1,9 @@
+id,name,type,age_years,base_oee
+CNC-001,Mazak Integrex 100,CNC Drehmaschine,8,0.8915160181604327
+CNC-002,Mazak Integrex 150,CNC Drehmaschine,9,0.8638121877875852
+CNC-003,Mazak Integrex 200,CNC Drehmaschine,8,0.8424165853995028
+CNC-004,Mazak Integrex 250,CNC Drehmaschine,8,0.788131705703548
+CNC-005,Mazak Integrex 300,CNC Fräsmaschine,9,0.8267192055594631
+CNC-006,Mazak Integrex 350,CNC Fräsmaschine,9,0.8791301608914464
+CNC-007,Mazak Integrex 400,CNC Fräsmaschine,7,0.787897621063794
+CNC-008,Mazak Integrex 450,CNC Fräsmaschine,9,0.8965419697120591
